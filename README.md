@@ -227,10 +227,10 @@ Every value is documented in `.env.example`; none of them is a secret.
 .venv/bin/python -m pytest
 ```
 
-On a clean clone of this repository (Python 3.14, OpenCV 5.1, numpy 2.5):
+On a clean clone of this repository (Python 3.14.4, OpenCV 5.1.0.95, numpy 2.5.5):
 
 ```
-54 passed in <time>
+54 passed in 5.64s
 ```
 
 The suite draws eleven synthetic renders and asserts the behaviour, not just the
